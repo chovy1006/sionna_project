@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(pip show:*)",
+      "Bash(conda env:*)",
+      "Bash(pip list:*)",
+      "Bash(conda run:*)",
+      "Bash(ls /home/jheng-sin-en/miniconda3/envs/sionna/lib/python*/site-packages/sionna/__init__.py)"
+    ]
+  }
+}

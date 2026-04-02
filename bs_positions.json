@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "origin_gps": {
+      "lat": 48.13773,
+      "lon": 11.57541
+    },
+    "origin_note": "Neues Rathaus / Marienplatz (mesh AABB 反推)",
+    "coordinate_system": "x=East(m), y=North(m)",
+    "source": "OpenCelliD (MCC=262, LTE)",
+    "n_bs": 8
+  },
+  "BS_POS": [
+    [
+      347.8,
+      18.9
+    ],
+    [
+      95.7,
+      -181.5
+    ],
+    [
+      266.2,
+      -337.3
+    ],
+    [
+      -30.4,
+      -203.7
+    ],
+    [
+      14.1,
+      18.9
+    ],
+    [
+      95.7,
+      141.4
+    ],
+    [
+      132.7,
+      -81.3
+    ],
+    [
+      214.3,
+      52.3
+    ]
+  ],
+  "bs_detail": [
+    {
+      "enb_id": 101505,
+      "n_sectors": 2,
+      "total_samples": 52,
+      "lat": 48.1379,
+      "lon": 11.5801,
+      "sx": 347.8,
+      "sy": 18.9,
+      "range_m": 3111,
+      "operator": "Deutsche Telekom",
+      "updated": "2025-09-09",
+      "sectors": [
+        0,
+        3
+      ]
+    },
+    {
+      "enb_id": 121441,
+      "n_sectors": 2,
+      "total_samples": 33,
+      "lat": 48.1361,
+      "lon": 11.5767,
+      "sx": 95.7,
+      "sy": -181.5,
+      "range_m": 1000,
+      "operator": "Deutsche Telekom",
+      "updated": "2025-09-09",
+      "sectors": [
+        0,
+        2
+      ]
+    },
+    {
+      "enb_id": 118705,
+      "n_sectors": 2,
+      "total_samples": 23,
+      "lat": 48.1347,
+      "lon": 11.579,
+      "sx": 266.2,
+      "sy": -337.3,
+      "range_m": 1000,
+      "operator": "Deutsche Telekom",
+      "updated": "2025-07-28",
+      "sectors": [
+        5,
+        15
+      ]
+    },
+    {
+      "enb_id": 133764,
+      "n_sectors": 1,
+      "total_samples": 18,
+      "lat": 48.1359,
+      "lon": 11.575,
+      "sx": -30.4,
+      "sy": -203.7,
+      "range_m": 2426,
+      "operator": "Deutsche Telekom",
+      "updated": "2025-08-05",
+      "sectors": [
+        0
+      ]
+    },
+    {
+      "enb_id": 106188,
+      "n_sectors": 1,
+      "total_samples": 13,
+      "lat": 48.1379,
+      "lon": 11.5756,
+      "sx": 14.1,
+      "sy": 18.9,
+      "range_m": 1000,
+      "operator": "Deutsche Telekom",
+      "updated": "2025-06-13",
+      "sectors": [
+        2
+      ]
+    },
+    {
+      "enb_id": 118039,
+      "n_sectors": 1,
+      "total_samples": 9,
+      "lat": 48.139,
+      "lon": 11.5767,
+      "sx": 95.7,
+      "sy": 141.4,
+      "range_m": 1000,
+      "operator": "Deutsche Telekom",
+      "updated": "2026-03-11",
+      "sectors": [
+        1
+      ]
+    },
+    {
+      "enb_id": 148325,
+      "n_sectors": 1,
+      "total_samples": 7,
+      "lat": 48.137,
+      "lon": 11.5772,
+      "sx": 132.7,
+      "sy": -81.3,
+      "range_m": 1000,
+      "operator": "Deutsche Telekom",
+      "updated": "2025-05-24",
+      "sectors": [
+        0
+      ]
+    },
+    {
+      "enb_id": 171206,
+      "n_sectors": 1,
+      "total_samples": 1,
+      "lat": 48.1382,
+      "lon": 11.5783,
+      "sx": 214.3,
+      "sy": 52.3,
+      "range_m": 1000,
+      "operator": "Deutsche Telekom",
+      "updated": "2024-12-05",
+      "sectors": [
+        0
+      ]
+    }
+  ]
+}

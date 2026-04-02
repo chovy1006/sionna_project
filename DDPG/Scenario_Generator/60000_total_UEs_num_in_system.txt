@@ -1,0 +1,430 @@
+##scenario 0## total_ue_num = 547
+
+##scenario 0## total_ue_num = 532
+
+##scenario 0## total_ue_num = 530
+
+##scenario 1## total_ue_num = 473
+##scenario 2## total_ue_num = 475
+##scenario 3## total_ue_num = 464
+##scenario 4## total_ue_num = 428
+
+##scenario 1## total_ue_num = 444
+##scenario 2## total_ue_num = 424
+##scenario 3## total_ue_num = 468
+##scenario 4## total_ue_num = 410
+
+##scenario 1## total_ue_num = 690
+##scenario 2## total_ue_num = 512
+##scenario 3## total_ue_num = 438
+##scenario 4## total_ue_num = 518
+
+
+##scenario 1## total_ue_num = 663
+##scenario 2## total_ue_num = 544
+##scenario 3## total_ue_num = 525
+##scenario 4## total_ue_num = 470
+
+##scenario 1## total_ue_num = 690
+##scenario 2## total_ue_num = 524
+##scenario 3## total_ue_num = 490
+##scenario 4## total_ue_num = 447
+
+##scenario 1## total_ue_num = 493
+##scenario 2## total_ue_num = 579
+##scenario 3## total_ue_num = 384
+##scenario 4## total_ue_num = 442
+
+##scenario 1## total_ue_num = 517
+##scenario 2## total_ue_num = 516
+##scenario 3## total_ue_num = 407
+##scenario 4## total_ue_num = 490
+
+##scenario 1## total_ue_num = 188
+##scenario 2## total_ue_num = 212
+##scenario 3## total_ue_num = 206
+##scenario 4## total_ue_num = 214
+
+##scenario 1## total_ue_num = 193
+##scenario 2## total_ue_num = 205
+##scenario 3## total_ue_num = 206
+##scenario 4## total_ue_num = 214
+
+##scenario 1## total_ue_num = 564
+##scenario 2## total_ue_num = 561
+##scenario 3## total_ue_num = 444
+##scenario 4## total_ue_num = 461
+
+##scenario 1## total_ue_num = 0
+##scenario 2## total_ue_num = 0
+##scenario 3## total_ue_num = 0
+##scenario 4## total_ue_num = 0
+
+##scenario 1## total_ue_num = 0
+##scenario 2## total_ue_num = 0
+##scenario 3## total_ue_num = 0
+##scenario 4## total_ue_num = 0
+
+##scenario 1## total_ue_num = 0
+##scenario 2## total_ue_num = 0
+##scenario 3## total_ue_num = 0
+##scenario 4## total_ue_num = 0
+
+##scenario 1## total_ue_num = 500
+##scenario 2## total_ue_num = 500
+##scenario 3## total_ue_num = 447
+##scenario 4## total_ue_num = 500
+
+##scenario 1## total_ue_num = 500
+##scenario 2## total_ue_num = 500
+##scenario 3## total_ue_num = 412
+##scenario 4## total_ue_num = 494
+
+##scenario 1## total_ue_num = 40
+##scenario 2## total_ue_num = 40
+##scenario 3## total_ue_num = 40
+##scenario 4## total_ue_num = 40
+
+##scenario 1## total_ue_num = 43
+##scenario 2## total_ue_num = 43
+##scenario 3## total_ue_num = 51
+##scenario 4## total_ue_num = 47
+
+#UEs=40
+#S6
+##scenario 1## total_ue_num = 38
+##scenario 2## total_ue_num = 41
+##scenario 3## total_ue_num = 42
+##scenario 4## total_ue_num = 40
+
+#S5
+##scenario 1## total_ue_num = 41
+##scenario 2## total_ue_num = 43
+##scenario 3## total_ue_num = 42
+##scenario 4## total_ue_num = 40
+
+#S4
+##scenario 1## total_ue_num = 40
+##scenario 2## total_ue_num = 42
+##scenario 3## total_ue_num = 37
+##scenario 4## total_ue_num = 39
+
+#S3
+##scenario 1## total_ue_num = 47
+##scenario 2## total_ue_num = 37
+##scenario 3## total_ue_num = 40
+##scenario 4## total_ue_num = 41
+
+#S2
+##scenario 1## total_ue_num = 49
+##scenario 2## total_ue_num = 57
+##scenario 3## total_ue_num = 46
+##scenario 4## total_ue_num = 48
+
+#S1
+##scenario 1## total_ue_num = 48
+##scenario 2## total_ue_num = 53
+##scenario 3## total_ue_num = 49
+##scenario 4## total_ue_num = 61
+
+##scenario 1## total_ue_num = 0
+##scenario 2## total_ue_num = 0
+##scenario 3## total_ue_num = 0
+##scenario 4## total_ue_num = 0
+
+UE without limit 0507
+ddpg(S1~S6)
+#S1
+##scenario 1## total_ue_num = 663
+##scenario 2## total_ue_num = 699
+##scenario 3## total_ue_num = 517
+##scenario 4## total_ue_num = 515
+
+#S2
+##scenario 1## total_ue_num = 581
+##scenario 2## total_ue_num = 455
+##scenario 3## total_ue_num = 495
+##scenario 4## total_ue_num = 513
+
+#S3
+##scenario 1## total_ue_num = 438
+##scenario 2## total_ue_num = 495
+##scenario 3## total_ue_num = 383
+##scenario 4## total_ue_num = 444
+
+#S4
+##scenario 1## total_ue_num = 361
+##scenario 2## total_ue_num = 495
+##scenario 3## total_ue_num = 474
+##scenario 4## total_ue_num = 376
+
+#S5
+##scenario 1## total_ue_num = 351
+##scenario 2## total_ue_num = 531
+##scenario 3## total_ue_num = 474
+##scenario 4## total_ue_num = 493
+
+meta(S6~S1)
+#S6
+##scenario 1## total_ue_num = 444
+##scenario 2## total_ue_num = 612
+##scenario 3## total_ue_num = 430
+##scenario 4## total_ue_num = 401
+
+#S5
+##scenario 1## total_ue_num = 406
+##scenario 2## total_ue_num = 399
+##scenario 3## total_ue_num = 460
+##scenario 4## total_ue_num = 449
+
+#S4
+##scenario 1## total_ue_num = 406
+##scenario 2## total_ue_num = 563
+##scenario 3## total_ue_num = 506
+##scenario 4## total_ue_num = 437
+
+#S3
+##scenario 1## total_ue_num = 376
+##scenario 2## total_ue_num = 563
+##scenario 3## total_ue_num = 445
+##scenario 4## total_ue_num = 461
+
+#S2
+##scenario 1## total_ue_num = 470
+##scenario 2## total_ue_num = 468
+##scenario 3## total_ue_num = 674
+##scenario 4## total_ue_num = 462
+
+#test
+#S3
+##scenario 1## total_ue_num = 489
+##scenario 2## total_ue_num = 400
+##scenario 3## total_ue_num = 441
+##scenario 4## total_ue_num = 398
+
+#S4
+##scenario 1## total_ue_num = 498
+##scenario 2## total_ue_num = 380
+##scenario 3## total_ue_num = 428
+##scenario 4## total_ue_num = 359
+
+#test baseline
+#S1
+##scenario 1## total_ue_num = 671
+##scenario 2## total_ue_num = 582
+##scenario 3## total_ue_num = 685
+##scenario 4## total_ue_num = 644
+
+#S2
+##scenario 1## total_ue_num = 410
+##scenario 2## total_ue_num = 442
+##scenario 3## total_ue_num = 512
+##scenario 4## total_ue_num = 498
+
+#S3
+##scenario 1## total_ue_num = 583
+##scenario 2## total_ue_num = 412
+##scenario 3## total_ue_num = 483
+##scenario 4## total_ue_num = 424
+
+#S4
+##scenario 1## total_ue_num = 451
+##scenario 2## total_ue_num = 388
+##scenario 3## total_ue_num = 491
+##scenario 4## total_ue_num = 415
+
+#S5
+##scenario 1## total_ue_num = 407
+##scenario 2## total_ue_num = 449
+##scenario 3## total_ue_num = 446
+##scenario 4## total_ue_num = 425
+
+#S6
+##scenario 1## total_ue_num = 425
+##scenario 2## total_ue_num = 599
+##scenario 3## total_ue_num = 441
+##scenario 4## total_ue_num = 466
+
+#S7
+##scenario 1## total_ue_num = 359
+##scenario 2## total_ue_num = 368
+##scenario 3## total_ue_num = 513
+##scenario 4## total_ue_num = 485
+
+#S8
+##scenario 1## total_ue_num = 409
+##scenario 2## total_ue_num = 425
+##scenario 3## total_ue_num = 369
+##scenario 4## total_ue_num = 381
+
+#S9
+##scenario 1## total_ue_num = 451
+##scenario 2## total_ue_num = 483
+##scenario 3## total_ue_num = 472
+##scenario 4## total_ue_num = 394
+
+#S10
+##scenario 1## total_ue_num = 483
+##scenario 2## total_ue_num = 529
+##scenario 3## total_ue_num = 423
+##scenario 4## total_ue_num = 471
+
+#S11
+##scenario 1## total_ue_num = 370
+##scenario 2## total_ue_num = 380
+##scenario 3## total_ue_num = 545
+##scenario 4## total_ue_num = 454
+
+#S12
+##scenario 1## total_ue_num = 377
+##scenario 2## total_ue_num = 479
+##scenario 3## total_ue_num = 443
+##scenario 4## total_ue_num = 483
+
+#reset training for result
+#DDPG and meta
+#S1
+##scenario 1## total_ue_num = 672
+##scenario 2## total_ue_num = 638
+##scenario 3## total_ue_num = 542
+##scenario 4## total_ue_num = 492
+
+#S2
+##scenario 1## total_ue_num = 480
+##scenario 2## total_ue_num = 472
+##scenario 3## total_ue_num = 627
+##scenario 4## total_ue_num = 638
+
+#S3
+##scenario 1## total_ue_num = 432
+##scenario 2## total_ue_num = 371
+##scenario 3## total_ue_num = 475
+##scenario 4## total_ue_num = 422
+
+#S4
+##scenario 1## total_ue_num = 433
+##scenario 2## total_ue_num = 489
+##scenario 3## total_ue_num = 434
+##scenario 4## total_ue_num = 418
+
+#S5
+##scenario 1## total_ue_num = 501
+##scenario 2## total_ue_num = 517
+##scenario 3## total_ue_num = 497
+##scenario 4## total_ue_num = 395
+
+#S6
+##scenario 1## total_ue_num = 407
+##scenario 2## total_ue_num = 473
+##scenario 3## total_ue_num = 401
+##scenario 4## total_ue_num = 390
+
+#DDPG
+#S6
+##scenario 1## total_ue_num = 407
+##scenario 2## total_ue_num = 473
+##scenario 3## total_ue_num = 401
+##scenario 4## total_ue_num = 390
+
+#S5
+##scenario 1## total_ue_num = 508
+##scenario 2## total_ue_num = 396
+##scenario 3## total_ue_num = 397
+##scenario 4## total_ue_num = 528
+
+#S4
+##scenario 1## total_ue_num = 499
+##scenario 2## total_ue_num = 536
+##scenario 3## total_ue_num = 491
+##scenario 4## total_ue_num = 456
+
+#S3
+##scenario 1## total_ue_num = 403
+##scenario 2## total_ue_num = 491
+##scenario 3## total_ue_num = 372
+##scenario 4## total_ue_num = 405
+
+#S2
+##scenario 1## total_ue_num = 529
+##scenario 2## total_ue_num = 449
+##scenario 3## total_ue_num = 505
+##scenario 4## total_ue_num = 589
+
+#S1
+##scenario 1## total_ue_num = 592
+##scenario 2## total_ue_num = 622
+##scenario 3## total_ue_num = 575
+##scenario 4## total_ue_num = 702
+
+#06/09
+#S1
+##scenario 1## total_ue_num = 562
+##scenario 2## total_ue_num = 707
+##scenario 3## total_ue_num = 503
+##scenario 4## total_ue_num = 576
+
+#S2
+##scenario 1## total_ue_num = 634
+##scenario 2## total_ue_num = 462
+##scenario 3## total_ue_num = 467
+##scenario 4## total_ue_num = 570
+
+#S3
+##scenario 1## total_ue_num = 460
+##scenario 2## total_ue_num = 470
+##scenario 3## total_ue_num = 469
+##scenario 4## total_ue_num = 415
+
+#S4
+##scenario 1## total_ue_num = 510
+##scenario 2## total_ue_num = 472
+##scenario 3## total_ue_num = 472
+##scenario 4## total_ue_num = 442
+
+#S5
+##scenario 1## total_ue_num = 439
+##scenario 2## total_ue_num = 347
+##scenario 3## total_ue_num = 502
+##scenario 4## total_ue_num = 404
+
+#S6
+##scenario 1## total_ue_num = 551
+##scenario 2## total_ue_num = 489
+##scenario 3## total_ue_num = 612
+##scenario 4## total_ue_num = 496
+
+#S7
+##scenario 1## total_ue_num = 457
+##scenario 2## total_ue_num = 413
+##scenario 3## total_ue_num = 470
+##scenario 4## total_ue_num = 491
+
+#S8
+##scenario 1## total_ue_num = 415
+##scenario 2## total_ue_num = 432
+##scenario 3## total_ue_num = 492
+##scenario 4## total_ue_num = 426
+
+#S9
+##scenario 1## total_ue_num = 449
+##scenario 2## total_ue_num = 485
+##scenario 3## total_ue_num = 541
+##scenario 4## total_ue_num = 533
+
+#S10
+##scenario 1## total_ue_num = 404
+##scenario 2## total_ue_num = 423
+##scenario 3## total_ue_num = 419
+##scenario 4## total_ue_num = 503
+
+#S11
+##scenario 1## total_ue_num = 502
+##scenario 2## total_ue_num = 499
+##scenario 3## total_ue_num = 428
+##scenario 4## total_ue_num = 366
+
+#S12
+##scenario 1## total_ue_num = 488
+##scenario 2## total_ue_num = 438
+##scenario 3## total_ue_num = 421
+##scenario 4## total_ue_num = 498
